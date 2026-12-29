@@ -56,6 +56,22 @@
   >
 
   <link rel="stylesheet" href="showcase.css">
+  <style>
+    .hero-text .hero-proof {
+      margin: 16px auto 0;
+      color: var(--gold-light);
+      font-size: clamp(.86rem, 2vw, 1rem);
+      font-weight: 600;
+      line-height: 1.5;
+      max-width: 40rem;
+    }
+    .showreel-heading h2 { margin: 0; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.1; }
+    .gallery-single { margin: 0 auto; }
+    @media (max-width: 620px) {
+      .hero-text .hero-proof { margin-top: 12px; }
+      .gallery-single img { border-radius: 18px; }
+    }
+  </style>
 </head>
 
 <body>
@@ -84,6 +100,7 @@
         Live looping, layered guitar and vocals —
         everything performed live.
       </p>
+      <p class="hero-proof">Over 1,000 live performances across London since 2016.</p>
     </div>
 
   </section>
@@ -95,9 +112,7 @@
   >
 
     <div class="section-heading showreel-heading">
-      <p class="eyebrow">Watch the show</p>
-
-      <h2>See the live experience.</h2>
+      <h2>Watch us live</h2>
     </div>
 
 
@@ -138,9 +153,7 @@
   <section class="content-section">
 
     <div class="section-heading">
-      <p class="eyebrow">Sounds Like a Full Band</p>
-
-      <h2Live Performance Highlights</h2>
+      <h2>Live performance highlights</h2>
     </div>
 
 
@@ -234,11 +247,10 @@
 
 <section class="content-section">
   <div class="section-heading">
-    <p class="eyebrow">Gallery</p>
-    <h2>On stage.</h2>
+    <h2>On stage</h2>
   </div>
 
-<div class="gallery-grid-two">
+<div class="gallery-single">
 
     <img
       src="assets/gallery-looping.jpg"
@@ -252,8 +264,7 @@
 
 <section class="content-section">
   <div class="section-heading">
-    <p class="eyebrow">What to expect</p>
-    <h2>What clients can expect.</h2>
+    <h2>What clients can expect</h2>
   </div>
 
 
@@ -274,7 +285,7 @@
 
         <p>
           From relaxed background music
-          to a full singalong set.
+          to upbeat dancefloor favourites.
         </p>
       </article>
 
@@ -290,10 +301,10 @@
 
 
       <article class="feature-card">
-        <h3>London experience</h3>
+        <h3>Professional setup</h3>
 
         <p>
-          Performing across London since 2016.
+          Professional PA and lighting, with flexible live sets tailored to the event.
         </p>
       </article>
 
@@ -330,7 +341,7 @@
 
 
   <footer>
-    Private client presentation · Not indexed by search engines
+    Private client presentation
   </footer>
 
 </main>
